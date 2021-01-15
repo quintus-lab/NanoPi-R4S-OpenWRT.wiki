@@ -16,7 +16,6 @@ net.ipv4.tcp_congestion_control = cubic
 3. Enable bbr effected even reboot system
 ```
 # modprobe tcp_bbr
-# echo "tcp_bbr" >> /etc/modules-load.d/modules.conf
 # echo "net.core.default_qdisc=fq" >> /etc/sysctl.d/12-tcp-bbr.conf
 # echo "net.ipv4.tcp_congestion_control=bbr" >> /etc/sysctl.d/12-tcp-bbr.conf
 # sysctl -p 
