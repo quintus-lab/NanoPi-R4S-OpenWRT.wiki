@@ -1,2 +1,1 @@
-Welcome to the NanoPi-R4S-OpenWRT wiki!
-1. Build FULLCONENAT kernel module on Armbian
+There has something about NanoPi-R4S, such as OpenWRT, Armbian....
