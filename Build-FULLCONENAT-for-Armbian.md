@@ -1,4 +1,4 @@
-### This is set up instructions on now to build netfilter-full-cone-nat for Armbian or Ubuntu.
+### This is set up instructions on How to build netfilter-full-cone-nat for Armbian or Ubuntu.
 
 Tested on ```Armbian 21.02.0-trunk.63 Focal with Linux 5.10.7-rockchip64```. Kernel used: ```5.10.7```. 
 
